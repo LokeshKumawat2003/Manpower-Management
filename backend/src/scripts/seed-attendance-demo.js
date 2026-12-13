@@ -24,6 +24,7 @@ const EMPLOYEES = [
 
 function localDate() {
   const date = new Date();
+  if (date.getDay() === 0) date.setDate(date.getDate() - 1);
   return {
     year: date.getFullYear(),
     month: String(date.getMonth() + 1).padStart(2, '0'),
