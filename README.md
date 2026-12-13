@@ -80,53 +80,24 @@ flowchart LR
 
 The screenshots below show the main administration and workforce workflows.
 
-<details open>
-<summary>Organization directory</summary>
-<br>
-<img src="docs/screenshots/01-organizations.png" alt="Admin organization directory with account status and organization list" width="100%">
-</details>
-
-<details>
-<summary>Organization locations</summary>
-<br>
-<img src="docs/screenshots/02-organization-locations.png" alt="Organization details and its locations" width="100%">
-</details>
-
-<details>
-<summary>Attendance register</summary>
-<br>
-<img src="docs/screenshots/03-attendance-register.png" alt="Monthly employee attendance register with editable day marks" width="100%">
-</details>
-
-<details>
-<summary>Payroll and wage register</summary>
-<br>
-<img src="docs/screenshots/04-payroll.png" alt="Payroll wage register with employee wages, overtime, bonus, and totals" width="100%">
-</details>
-
-<details>
-<summary>Invoice</summary>
-<br>
-<img src="docs/screenshots/05-invoice.png" alt="Invoice breakdown calculated from attendance and configured rates" width="100%">
-</details>
-
-<details>
-<summary>Location document pack</summary>
-<br>
-<img src="docs/screenshots/06-document-pack.png" alt="Selectable PDF document pack for a location and payroll month" width="100%">
-</details>
-
-<details>
-<summary>Statutory PDFs</summary>
-<br>
-<img src="docs/screenshots/07-statutory-documents.png" alt="Statutory PDF uploads organized by document type and month" width="100%">
-</details>
-
-<details>
-<summary>Settings</summary>
-<br>
-<img src="docs/screenshots/08-settings.png" alt="Admin settings for salary slips, templates, and attendance symbols" width="100%">
-</details>
+<table>
+	<tr>
+		<td><strong>Organization directory</strong><br><img src="docs/screenshots/01-organizations.png" alt="Admin organization directory with account status and organization list" width="100%"></td>
+		<td><strong>Organization locations</strong><br><img src="docs/screenshots/02-organization-locations.png" alt="Organization details and its locations" width="100%"></td>
+	</tr>
+	<tr>
+		<td><strong>Attendance register</strong><br><img src="docs/screenshots/03-attendance-register.png" alt="Monthly employee attendance register with editable day marks" width="100%"></td>
+		<td><strong>Payroll and wage register</strong><br><img src="docs/screenshots/04-payroll.png" alt="Payroll wage register with employee wages, overtime, bonus, and totals" width="100%"></td>
+	</tr>
+	<tr>
+		<td><strong>Invoice</strong><br><img src="docs/screenshots/05-invoice.png" alt="Invoice breakdown calculated from attendance and configured rates" width="100%"></td>
+		<td><strong>Location document pack</strong><br><img src="docs/screenshots/06-document-pack.png" alt="Selectable PDF document pack for a location and payroll month" width="100%"></td>
+	</tr>
+	<tr>
+		<td><strong>Statutory PDFs</strong><br><img src="docs/screenshots/07-statutory-documents.png" alt="Statutory PDF uploads organized by document type and month" width="100%"></td>
+		<td><strong>Settings</strong><br><img src="docs/screenshots/08-settings.png" alt="Admin settings for salary slips, templates, and attendance symbols" width="100%"></td>
+	</tr>
+</table>
 
 ## Technology
 
