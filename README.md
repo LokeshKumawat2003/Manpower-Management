@@ -130,7 +130,7 @@ npm install
 npm run dev
 ```
 
-Open the URL printed by Vite, normally `http://localhost:5173`. Vite proxies `/api` requests to `http://localhost:5000`. Set `VITE_API_URL` if the API is hosted elsewhere.
+Open the URL printed by Vite, normally `http://localhost:5173`. By default, the frontend sends API requests to `https://manpower-management-10a5.onrender.com/api`. To use the local backend instead, set `VITE_API_URL=/api`; Vite then proxies those requests to `http://localhost:5000`. Set `VITE_API_URL` to another API base URL when needed.
 
 The health endpoint is available at `http://localhost:5000/api/health`. It works without MongoDB; database-backed requests return `503` until the database is connected.
 

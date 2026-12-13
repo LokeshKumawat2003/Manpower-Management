@@ -20,8 +20,8 @@ export class ApiError extends Error {
 }
 
 const api = axios.create({
-  // Same-origin `/api` when the backend serves the built frontend; override with VITE_API_URL if needed.
-  baseURL: import.meta.env.VITE_API_URL ?? '/api',
+  // Set VITE_API_URL=/api to use the local Vite proxy instead of the hosted API.
+  baseURL: import.meta.env.VITE_API_URL ?? 'https://manpower-management-10a5.onrender.com/api',
   withCredentials: true,
 });
 
